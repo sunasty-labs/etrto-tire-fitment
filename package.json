@@ -7,7 +7,7 @@
   "homepage": "https://tiregap.com/",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/bsulyan/etrto-tire-fitment.git"
+    "url": "git+https://github.com/sunasty-labs/etrto-tire-fitment.git"
   },
   "keywords": [
     "etrto",
