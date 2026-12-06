@@ -1,0 +1,47 @@
+{
+  "name": "etrto-tire-fitment",
+  "version": "1.0.0",
+  "description": "Zero-dependency TypeScript calculations for ETRTO/TRA metric and flotation tire diameter, sidewall height, speedometer delta, wheel offset clearance, and approved rim widths.",
+  "license": "MIT",
+  "author": "Ulysan <contact@tiregap.com>",
+  "homepage": "https://tiregap.com/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bsulyan/etrto-tire-fitment.git"
+  },
+  "keywords": [
+    "etrto",
+    "tra",
+    "tire-size",
+    "wheel-offset",
+    "backspacing",
+    "speedometer-error",
+    "flotation-tires",
+    "typescript"
+  ],
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "coverage": "vitest run --coverage"
+  },
+  "devDependencies": {
+    "@vitest/coverage-v8": "^3.2.0",
+    "typescript": "^5.8.0",
+    "vitest": "^3.2.0"
+  }
+}
